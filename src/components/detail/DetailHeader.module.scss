@@ -1,0 +1,38 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+}
+
+.areaTag,
+.genreTag {
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.areaTag {
+  background: #c8321e;
+  color: #ffffff;
+}
+
+.genreTag {
+  background: #e9edf2;
+  color: var(--color-ink);
+}
+
+.name {
+  font-size: 2rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--color-text-sub);
+}

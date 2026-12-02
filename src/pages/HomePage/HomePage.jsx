@@ -6,7 +6,6 @@ function HomePage() {
   return (
     <>
       <h1>ホーム</h1>
-      <Link to="/restaurants/1">サンプル飯店の詳細を見る</Link>
       <div className={styles.list}>
         {restaurants.map((restaurant) => (
           <RestaurantCard key={restaurant.id} restaurant={restaurant} />

@@ -1,0 +1,28 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.back {
+  font-size: 0.9rem;
+  color: #1f5fa8;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.headerArea {
+  flex: 1 1 400px;
+}
+
+.infoArea {
+  flex: 0 1 280px;
+}
