@@ -1,0 +1,43 @@
+@use "../../styles/variables" as *;
+
+// ヘッダー全体
+
+.header {
+  background-color: $color-surface;
+  border-bottom: 1px solid $color-border;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+}
+
+.inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: $font-heading;
+  font-weight: 900;
+  font-size: 20px;
+  color: $color-ink;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+}
+
+.navLink {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: $color-ink;
+  text-decoration: none;
+}

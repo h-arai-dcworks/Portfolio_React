@@ -1,0 +1,96 @@
+@use "../../styles/variables" as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(22, 32, 46, 0.6);
+}
+
+.modal {
+  padding: 2rem;
+  background-color: $color-surface;
+  border-radius: 1rem;
+}
+
+.wheel {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  transition: transform 4s cubic-bezier(0.17, 0.67, 0.12, 1);
+}
+
+.wheelWrap {
+  position: relative;
+  width: 240px;
+  margin: 0 auto;
+}
+.pointer {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  z-index: 1;
+  transform: translateX(-50%);
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 22px solid $color-ink;
+}
+
+.label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 50%;
+  height: 20px;
+  margin-top: -10px;
+  line-height: 20px;
+  transform-origin: left center;
+  text-align: right;
+  padding-right: 12px;
+  padding-left: 20%;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12px;
+  font-weight: 700;
+  color: $color-surface;
+}
+
+.actions {
+  gap: 10px;
+  display: flex;
+  gap: 16px;
+
+  .spinButton {
+    gap: 10px;
+    margin-top: 24px;
+    padding: 10px 24px;
+    border: 1px solid $color-border-strong;
+    border-radius: 999px;
+    background-color: $color-surface;
+    color: $color-ink;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid #1f5fa8;
+      outline-offset: 2px;
+    }
+  }
+}
+.result {
+  margin: 1rem; // ← ブラウザの初期マージンを消す
+  font-size: 18px;
+  font-weight: 700;
+  color: $color-ink;
+}
+
+.link {
+  margin: 1rem;
+}

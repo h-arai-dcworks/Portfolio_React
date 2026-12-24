@@ -1,0 +1,36 @@
+@use "../../styles/variables" as *;
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.label {
+  width: 5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: $color-ink;
+}
+// 入力欄
+.input {
+  flex: 1;
+  max-width: 320px;
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  border: 0.125rem solid $color-border-strong;
+  border-radius: 63rem;
+  background: $color-surface;
+  color: $color-ink;
+  font-family: inherit;
+  font-size: 1rem;
+
+  &::placeholder {
+    color: $color-text-sub;
+  }
+
+  &:focus-visible {
+    outline: 0.15rem solid #1f5fa8;
+    outline-offset: 2px;
+  }
+}

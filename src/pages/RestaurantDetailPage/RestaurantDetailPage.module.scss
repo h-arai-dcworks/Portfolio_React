@@ -1,3 +1,4 @@
+@use "../../styles/variables" as *;
 .page {
   max-width: 1000px;
   margin: 0 auto;
@@ -25,4 +26,11 @@
 
 .infoArea {
   flex: 0 1 280px;
+  background-color: $color-surface;
+  border-radius: 1rem;
+  border: 1px solid $color-border;
+}
+
+.row {
+  border-bottom: 1px solid $color-text-light;
 }

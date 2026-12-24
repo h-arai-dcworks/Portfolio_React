@@ -1,0 +1,12 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+
+  @media (max-width: 767px) {
+    padding: 0 16px;
+  }
+}

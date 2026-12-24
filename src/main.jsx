@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "./styles/variables.css";
-import "./styles/global.css";
+import "./styles/variables.scss";
+import "./styles/global.scss";
 import App from "./App.jsx";
 import { BrowserRouter } from "react-router-dom";
 
